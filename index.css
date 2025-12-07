@@ -1,0 +1,446 @@
+
+body {
+    height: 200vh;
+  /* margin: 0;
+  padding: 0; */
+  /* overflow: hidden; */
+  background-color: black;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+
+
+
+.main{
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  position: relative;
+  
+  background-image: url("ChatGPT Image Jun 29, 2025, 06_53_34 PM (1).png");
+  background-size: cover;             /* Covers the whole area */
+  background-position: center center; /* Center the image */
+  background-repeat: no-repeat;       /* Stop tiling */
+   overflow: hidden; 
+   /* display: flex;
+  justify-content: center;
+  align-items: center; */
+
+}
+
+.main{
+  transform: scale(1); /* Adjust value */
+  transform-origin: center;
+}
+
+.solarsytem {
+  position: relative;
+  width: 100em;  /* or a value that fits your entire solar system */
+  height: 100em;
+  margin-top: 25rem;
+  margin-left: 40rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.solarsytem{
+  transform: scale(0.38); /* Adjust value */
+  transform-origin: center;
+}
+
+
+
+img{
+    height: 150%;
+    width: 150%;
+}
+.sun{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 15em;
+    left: 15em;
+    width: 10em;
+    height: 10em;
+    border-radius: 50%;
+    box-shadow: 0 0 7em rgb(300,140,0);
+    animation: orbit 50s linear infinite;
+}
+.star{
+    position: absolute;
+    background-color: white;
+    border-radius: 50%;
+    z-index: 1;
+      transition: filter 0.3s ease;
+}
+/* .star:hover {
+  filter: brightness(2); 
+  
+   cursor: pointer;
+} */
+
+/* body,.hero{
+    position: relative;
+    overflow: hidden;
+} */
+.mercury,.venus,.earth,.moon,.mars,.jupiter,.saturn,.uranus,.neptune,.pluto {
+    position: absolute;
+    border-style: solid;
+    border-color: white transparent transparent transparent;
+    border-width: 0.1em 0.1em 0 0;
+    border-radius: 50%;
+}
+.mercury {
+    top: 12.5em;
+    left: 12.5em;
+    width: 15em;
+    height: 15em;
+    animation: orbit 68.7s linear infinite;
+}
+
+.venus {
+    top: 10em;
+    left: 10em;
+    width: 20em;
+    height: 20em;
+    animation: orbit 48.7s linear infinite;
+}
+
+.earth {
+    top: 6em;
+    left: 6em;
+    width: 28em;
+    height: 28em; 
+    animation: orbit 36.5s linear infinite;   
+}
+.moon {
+    top: 2em;
+    right: -1em;
+    width: 7em;
+    height: 7em; 
+    animation: orbit 2.7s linear infinite;
+}
+.mars {
+    top: 2em;
+    left: 2.5em;
+    width: 36em;
+    height: 36em; 
+    animation: orbit 26.5s linear infinite;
+}
+.jupiter {
+    top: -2em;
+    left: -2em;
+    width: 45em;
+    height: 45em; 
+    animation: orbit 21s linear infinite;
+}
+.saturn {
+    top: -7em;
+    left: -7em;
+    width: 55em;
+    height: 55em; 
+    animation: orbit 17s linear infinite;
+}
+.uranus {
+    top: -12em;
+    left: -12em;
+    width: 65em;
+    height: 65em; 
+    animation: orbit 19s linear infinite;
+}
+.neptune {
+    top: -17em;
+    left: -17em;
+    width: 75em;
+    height: 75em; 
+    animation: orbit 15s linear infinite;
+}
+.pluto {
+    top: -22em;
+    left: -22em;
+    width: 85em;
+    height: 85em; 
+    animation: orbit 18s linear infinite;
+}
+
+
+.mercury::before,.venus::before,.earth::before,.moon::before,
+.mars::before,.jupiter::before,
+.saturn::before,.uranus::before,.neptune::before,
+.pluto::before{
+    content:' ' ;
+    position: absolute;
+    border-radius:50%;
+     animation: orbit 50s linear infinite;
+
+}
+.mercury::before{
+    top:1.5em;
+    right:0.8em;
+    width: 2em;
+    height: 2em;
+    background-image:url("Screenshot\ 2025-06-29\ 175907.png") ;
+    background-size:75px;
+    background-position-x: 58px;
+    background-position-y: -7px;
+}
+.venus::before{
+    top:2em;
+    right:2em;
+    width: 2em;
+    height: 2em;
+    background-image:url("Screenshot_2025-06-29_175952-removebg-preview.png") ;
+    background-size:73px;
+    background-position-x: 58px;
+    background-position-y: -7px;
+}
+
+
+.earth::before{
+    top:3em;
+    right:0em;
+    width: 6em;
+    height: 5em;
+    background-image:url("3d-rendering-planet-earth-removebg-preview.png") ;
+
+    background-size:cover;
+}
+/* .moon::before{
+      top:0.1em;
+    right:0.2em;
+    width: 1.2em;
+    height: 0.4em; */
+    /* background-image:url("Screenshot_2025-06-29_180055-removebg-preview.png") ; */
+
+     /* background-size: 20px;
+     background-position-x: 10px;
+    background-position-y: -2px; */
+    
+
+
+*/
+.mars::before{
+      top:9em;
+    right:0.2em;
+    width: 1.2em;
+    height: 1.2em;
+    background-image:url("Screenshot_2025-06-29_180055-removebg-preview.png") ;
+    
+    background-size: 12px;
+     background-position-x: 10px;
+    background-position-y: -2px;
+
+}
+.jupiter::before{
+      top:6em;
+    right:3em;
+    width: 5em;
+    height: 5em;
+    background-image:url("Screenshot_2025-07-02_015740-removebg-preview.png") ;
+    
+    background-size: cover;
+    
+
+}
+.saturn::before{
+      top:6em;
+    right:3em;
+    width: 5em;
+    height:5em;
+    background-image:url("Screenshot_2025-06-29_180653-removebg-preview.png") ;
+
+    background-size: 100px;
+     background-position-x: -10px;
+    background-position-y: -0.1px;
+    
+}
+.uranus::before{
+      top:7em;
+    right:9em;
+    width: 4em;
+    height: 4em;
+    background-image:url("Screenshot_2025-06-29_180327-removebg-preview.png") ;
+
+    background-size: cover;
+    
+}
+.neptune::before{
+      top:8.5em;
+    right:9em;
+    width: 4em;
+    height: 4em;
+    background-image:url("Screenshot_2025-07-06_015653-removebg-preview.png") ;
+    background-size: cover;
+    /* background-size: 30px;
+    background-position-x: 30px;
+    background-position-y: 0px; */
+    
+    
+}
+.pluto::before{
+      top:11em;
+    right:10em;
+    width: 4em;
+    height: 4em;
+    background-image:url("Screenshot_2025-07-06_020932-removebg-preview.png") ;
+
+     background-size: 50px;
+     background-position-x: -30px;
+    background-position-y: 2px;  
+    background-size: cover; 
+     
+    
+}
+
+  @keyframes orbit{
+    to{
+        transform:rotate(360deg) ;
+    }
+
+}  
+.hero1{
+  background-color: black;
+  padding: 150px;
+  top: 0px;
+  bottom: 0px;
+  left: 0px;
+  right: 50px;
+  width: 280px;
+  height: 280px;
+  background-image: url(Screenshot\ 2025-07-08\ 114410.png);
+  border-radius: 50%;
+  background-size: cover;
+  box-shadow: -20px -30px 50px 2px #000
+  inset, 0 0 30px 2px #000;
+  animation: spin 40s linear alternate
+  infinite;
+}
+
+@keyframes spin {
+    100%{background-position: 100%;}
+}
+
+ /* ===== Left-side Intro Text Styling =====  */
+ .intro {
+  position: absolute;
+  top: 50%;
+  left: 8%;
+  transform: translateY(-50%);
+  max-width: 400px;
+  color: #fff;
+  text-align: left;
+  animation: fadeIn 3s ease-in-out;
+  z-index: 10;
+}
+
+.intro h1 {
+  font-size: 4em;
+  font-weight: 700;
+  background: linear-gradient(90deg, #ffcc00, #ba7344, #d46246);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 18px rgba(210, 165, 0, 0.8);
+  animation: glow 2.5s ease-in-out infinite alternate;
+  letter-spacing: 2px;
+}
+
+.intro h2 {
+  margin-top: 1em;
+  font-size: 1.1em;
+  font-weight: 400;
+  line-height: 1.5em;
+  color: rgba(240, 163, 163, 0.85);
+  text-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+  animation: floatText 6s ease-in-out infinite;
+  border: #e7e2e2 ;
+}
+
+ /* ===== Animations =====  */
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(-40%); }
+  100% { opacity: 1; transform: translateY(-50%); }
+}
+
+@keyframes glow {
+  0% { text-shadow: 0 0 20px #ff6600, 0 0 40px #ff6600; }
+  100% { text-shadow: 0 0 30px #ff3300, 0 0 60px #ff3300; }
+}
+
+@keyframes floatText {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+
+.earth-section{
+  display: flex;
+  flex-direction: row;
+  
+}
+
+
+
+.earth-text {
+            max-width: 600px;
+            text-align: left;
+            padding: 20px;
+            border-left: 2px solid #00aaff; /* A subtle blue line */
+            width: 45%;
+        }
+
+        /* H1 Styling: The Main Title ("Earth") */
+        .bg {
+            font-size: 4em; /* Large and impactful */
+            color: #00ccff; /* Bright blue for a cosmic/space feel */
+            letter-spacing: 5px;
+            text-shadow: 0 0 10px rgba(0, 204, 255, 0.7); /* Subtle glow */
+            transition: color 0.3s ease, transform 0.3s ease;
+        }
+
+        /* H1 Hover Effect: A subtle "lift" and color change */
+        .bg:hover {
+            color: #ffffff; /* White on hover */
+            transform: translateY(-5px) scale(1.02); /* Moves up and slightly larger */
+            text-shadow: 0 0 20px rgba(255, 255, 255, 1); /* Brighter glow */
+        }
+
+        /* H2 Styling: A Subtitle/Introductory phrase */
+        /* I'm using an h2 for the first line: "Explore the wonders of our beautiful planet..." */
+        .hg {
+            font-size: 1.5em;
+            color: #D6AEFF; /* Light green for "life" theme */
+            margin-top: 0;
+            margin-bottom: 15px;
+            transition: letter-spacing 0.5s ease;
+        }
+
+        /* H2 Hover Effect: A 'stretching' effect */
+        .hg:hover {
+            letter-spacing: 2px;
+        }
+
+        /* Paragraph Styling: The descriptive text */
+        .pg {
+            font-size: 1.1em;
+            line-height: 1.6;
+            color: #cccccc; /* Slightly dimmed white */
+        }
+
+        /* CSS Animation: A subtle breathing/pulsing effect for the H1 */
+        @keyframes pulseGlow {
+            0% { text-shadow: 0 0 10px rgba(0, 204, 255, 0.7); }
+            50% { text-shadow: 0 0 15px rgba(0, 204, 255, 1); }
+            100% { text-shadow: 0 0 10px rgba(0, 204, 255, 0.7); }
+        }
+
+        .bg {
+            /* Apply the animation */
+            animation: pulseGlow 4s infinite alternate;
+        }
+
+
